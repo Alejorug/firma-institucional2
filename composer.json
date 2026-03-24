@@ -1,0 +1,13 @@
+{
+    "name": "user/qr",
+    "description": "Generador de firma",
+    "authors": [
+        {
+            "name": "Alejandro",
+            "email": "rugelcamp@gmail.com"
+        }
+    ],
+    "require": {
+        "endroid/qr-code": "^6.0"
+    }
+}
